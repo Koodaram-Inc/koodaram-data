@@ -1,0 +1,24 @@
+{
+  "name": "Peters inn",
+  "college": "International Film Festival of Keralam",
+  "roomType": "Double/Triple Sharing",
+  "price": "600-700 / night",
+  "distance": "~500m",
+  "gender": "",
+  "contact": {
+    "phone": "07736688181",
+    "whatsapp": "917736688181"
+  },
+  "rating": "4.7",
+  "curfew": "",
+  "bathroom": "",
+  "advance": "",
+  "amenities": [],
+  "images": [
+    "1.png",
+    "2.jpg",
+    "3.png",
+    "4.png"
+  ],
+  "gmap": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3946.0866607797097!2d76.9473308!3d8.490954900000002!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3b05bb42794f3b25%3A0x2907fbf0955527d2!2sPeters%20inn%20Thiruvananthapuram!5e0!3m2!1sen!2sin!4v1796876378183!5m2!1sen!2sin"
+}
