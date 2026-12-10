@@ -1,0 +1,22 @@
+{
+  "name": "Shanti PG",
+  "location": "House No. 39, Shanti Nagar Road, Near Secretariat Main Block, Statue, Pulimoodu, Thiruvananthapuram, Kerala 695001",
+  "college": "International Film Festival of Keralam",
+  "roomType": "Shared",
+  "price": "6500 / month",
+  "distance": "~1km",
+  "gender": "female",
+  "contact": {
+    "phone": "",
+    "whatsapp": ""
+  },
+  "rating": "",
+  "curfew": "",
+  "bathroom": "",
+  "advance": "",
+  "amenities": [
+    "Food"
+  ],
+  "images": [],
+  "gmap": ""
+}

@@ -1,0 +1,26 @@
+{
+  "name": "Sathi Homes Ladies Hostel",
+  "location": "Vrindavan Garden, Near Sree Padmanabha Theater, East Fort, Thiruvananthapuram, Kerala 695036",
+  "college": "International Film Festival of Keralam",
+  "roomType": "Shared",
+  "price": "",
+  "distance": "~1.5km",
+  "gender": "female",
+  "contact": {
+    "phone": "9446481828",
+    "whatsapp": "919446481828"
+  },
+  "rating": "",
+  "curfew": "",
+  "bathroom": "",
+  "advance": "",
+  "amenities": [
+    "WiFi",
+    "Food",
+    "CCTV",
+    "Security",
+    "Study Room"
+  ],
+  "images": [],
+  "gmap": ""
+}

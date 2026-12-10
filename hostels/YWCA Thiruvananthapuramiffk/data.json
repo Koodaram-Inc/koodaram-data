@@ -1,0 +1,30 @@
+{
+  "name": "YWCA Thiruvananthapuram",
+  "location": "Spencer Junction, M.G. Road, Thiruvananthapuram, Kerala 695001",
+  "college": "International Film Festival of Keralam",
+  "roomType": "Single / Double / Dormitory",
+  "price": "",
+  "distance": "~1.2km",
+  "gender": "female",
+  "contact": {
+    "phone": "04712463690",
+    "whatsapp": "918547263690"
+  },
+  "rating": "",
+  "curfew": "",
+  "bathroom": "Attached",
+  "advance": "",
+  "amenities": [
+    "AC",
+    "Hot Water",
+    "Food",
+    "Security"
+  ],
+  "images": [
+    "1.jpg",
+    "2.jpg",
+    "3.jpg",
+    "4.jpg"
+  ],
+  "gmap": ""
+}

@@ -1,0 +1,25 @@
+{
+  "name": "Sakhi KSFDC Dormitory",
+  "location": "Kairali-Sree-Nila Theatre Complex, Kalabhavan Mani Rd, Aristo Junction, Thampanoor, Thiruvananthapuram, Kerala 695001",
+  "college": "International Film Festival of Keralam",
+  "roomType": "Dormitory",
+  "price": "500 + GST / 24hr",
+  "distance": "~200m",
+  "gender": "female",
+  "contact": {
+    "phone": "",
+    "whatsapp": ""
+  },
+  "rating": "",
+  "curfew": "",
+  "bathroom": "Attached",
+  "advance": "",
+  "amenities": [
+    "WiFi",
+    "AC",
+    "Parking",
+    "Security"
+  ],
+  "images": [],
+  "gmap": ""
+}
