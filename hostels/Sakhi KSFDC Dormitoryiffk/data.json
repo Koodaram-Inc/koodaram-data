@@ -20,6 +20,8 @@
     "Parking",
     "Security"
   ],
-  "images": [],
+  "images": [
+    "1.png"
+  ],
   "gmap": ""
 }
