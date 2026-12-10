@@ -19,6 +19,9 @@
     "Food",
     "Parking"
   ],
-  "images": [],
+  "images": [
+    "1.png",
+    "2.png"
+  ],
   "gmap": ""
 }

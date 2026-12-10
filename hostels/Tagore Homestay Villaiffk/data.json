@@ -18,6 +18,8 @@
     "AC",
     "Parking"
   ],
-  "images": [],
+  "images": [
+    "1.png"
+  ],
   "gmap": ""
 }
