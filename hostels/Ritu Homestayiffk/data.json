@@ -1,0 +1,23 @@
+{
+  "name": "Ritu Homestay",
+  "college": "International Film Festival of Keralam",
+  "roomType": "",
+  "price": "",
+  "distance": "~1.2km",
+  "gender": "",
+  "contact": {
+    "phone": "",
+    "whatsapp": ""
+  },
+  "rating": "4.8",
+  "curfew": "",
+  "bathroom": "",
+  "advance": "",
+  "amenities": [],
+  "images": [
+    "1.png",
+    "2.png",
+    "3.png"
+  ],
+  "gmap": ""
+}
