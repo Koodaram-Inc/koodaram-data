@@ -1,0 +1,25 @@
+{
+  "name": "Trivpods Capsule",
+  "location": "Above MRF Ambady Tyres, Oottukuzhy - Panavila Road, Panavila, Thycaud, Thiruvananthapuram, Kerala 695014",
+  "college": "International Film Festival of Keralam",
+  "roomType": "Capsule / Bunk / Private",
+  "price": "1400-2200 / night",
+  "distance": "~1.2km",
+  "gender": "co-ed",
+  "contact": {
+    "phone": "04713578959",
+    "whatsapp": ""
+  },
+  "rating": "4.6",
+  "curfew": "No curfew",
+  "bathroom": "Shared / Attached",
+  "advance": "",
+  "amenities": [
+    "WiFi",
+    "AC",
+    "Hot Water",
+    "Security"
+  ],
+  "images": [],
+  "gmap": ""
+}

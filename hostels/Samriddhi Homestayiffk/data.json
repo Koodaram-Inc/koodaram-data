@@ -1,0 +1,27 @@
+{
+  "name": "Samriddhi Homestay",
+  "location": "Ambedkar Road, Near Chaithritha Ladies Homestay, Punnakkamugal, Thiruvananthapuram, Kerala 695032",
+  "college": "International Film Festival of Keralam",
+  "roomType": "Double/Dormitory",
+  "price": "900-1300 / night",
+  "distance": "~6km",
+  "gender": "co-ed",
+  "contact": {
+    "phone": "08796648046",
+    "whatsapp": "918796648046"
+  },
+  "rating": "4.3",
+  "curfew": "",
+  "bathroom": "Attached",
+  "advance": "",
+  "amenities": [
+    "WiFi",
+    "AC",
+    "Food",
+    "Parking",
+    "Laundry",
+    "Hot Water"
+  ],
+  "images": [],
+  "gmap": ""
+}

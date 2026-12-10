@@ -1,0 +1,27 @@
+{
+  "name": "Ijasin Ladies Hostel",
+  "location": "Near Manjalikulam Stadium Road, Pulimoodu, Thampanoor, Thiruvananthapuram",
+  "college": "International Film Festival of Keralam",
+  "roomType": "Double/Triple/Four Sharing",
+  "price": "4500-7000 / month",
+  "distance": "~500m",
+  "gender": "female",
+  "contact": {
+    "phone": "08907922333",
+    "whatsapp": "918907922333"
+  },
+  "rating": "4.8",
+  "curfew": "",
+  "bathroom": "Attached / Common",
+  "advance": "",
+  "amenities": [
+    "WiFi",
+    "Food",
+    "Laundry",
+    "Parking",
+    "CCTV",
+    "Security"
+  ],
+  "images": [],
+  "gmap": ""
+}

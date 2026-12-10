@@ -1,0 +1,23 @@
+{
+  "name": "Bytedance Dormitory",
+  "location": "Ground Floor, Chandrasekharan Nair Stadium, Palayam, Thiruvananthapuram, Kerala 695034",
+  "college": "International Film Festival of Keralam",
+  "roomType": "Dormitory",
+  "price": "250 / night",
+  "distance": "~2.5km",
+  "gender": "co-ed",
+  "contact": {
+    "phone": "04712305251",
+    "whatsapp": ""
+  },
+  "rating": "4.4",
+  "curfew": "",
+  "bathroom": "Common",
+  "advance": "",
+  "amenities": [
+    "AC",
+    "Security"
+  ],
+  "images": [],
+  "gmap": ""
+}

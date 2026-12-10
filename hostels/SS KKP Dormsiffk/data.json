@@ -1,0 +1,25 @@
+{
+  "name": "SS KKP Dorms",
+  "location": "Sabapathy Street, Arikkada Road, Chalai Market Road, Chalai, Thiruvananthapuram, Kerala 695036",
+  "college": "International Film Festival of Keralam",
+  "roomType": "Dormitory / Double Sharing",
+  "price": "700-1500 / night",
+  "distance": "~1km",
+  "gender": "co-ed",
+  "contact": {
+    "phone": "9497817701",
+    "whatsapp": "919497817701"
+  },
+  "rating": "4.2",
+  "curfew": "",
+  "bathroom": "Common",
+  "advance": "",
+  "amenities": [
+    "WiFi",
+    "AC",
+    "Hot Water",
+    "Parking"
+  ],
+  "images": [],
+  "gmap": ""
+}

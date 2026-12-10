@@ -1,0 +1,24 @@
+{
+  "name": "FlexTays Urban",
+  "location": "B Lane, Kowdiar Gardens, Pipinmoodu, Kowdiar, Thiruvananthapuram, Kerala 695003",
+  "college": "International Film Festival of Keralam",
+  "roomType": "Double Sharing",
+  "price": "950-1200 / night",
+  "distance": "~5.2km",
+  "gender": "co-ed",
+  "contact": {
+    "phone": "07510889033",
+    "whatsapp": "917510889033"
+  },
+  "rating": "4.9",
+  "curfew": "",
+  "bathroom": "Attached",
+  "advance": "",
+  "amenities": [
+    "WiFi",
+    "AC",
+    "CCTV"
+  ],
+  "images": [],
+  "gmap": ""
+}
