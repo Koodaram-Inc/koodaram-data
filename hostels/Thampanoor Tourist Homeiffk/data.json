@@ -1,0 +1,22 @@
+{
+  "name": "Thampanoor Tourist Home",
+  "location": "Opposite Trivandrum Central Railway Station, Thampanoor, Thiruvananthapuram",
+  "college": "International Film Festival of Keralam",
+  "roomType": "Double Sharing",
+  "price": "900-1500 / night",
+  "distance": "~300m",
+  "gender": "co-ed",
+  "contact": {
+    "phone": "",
+    "whatsapp": ""
+  },
+  "rating": "",
+  "curfew": "No curfew",
+  "bathroom": "Attached",
+  "advance": "",
+  "amenities": [
+    "AC"
+  ],
+  "images": [],
+  "gmap": ""
+}

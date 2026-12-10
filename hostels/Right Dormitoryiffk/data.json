@@ -1,0 +1,22 @@
+{
+  "name": "Right Dormitory",
+  "location": "SS Kovil Road, Near Sree Lakshmi Bhavan Hotel, Overbridge, Santhi Nagar, Thampanoor, Thiruvananthapuram",
+  "college": "International Film Festival of Keralam",
+  "roomType": "Dormitory / Pod / Private",
+  "price": "250 / night",
+  "distance": "~500m",
+  "gender": "co-ed",
+  "contact": {
+    "phone": "9995630677",
+    "whatsapp": "919995630677"
+  },
+  "rating": "",
+  "curfew": "",
+  "bathroom": "Common",
+  "advance": "",
+  "amenities": [
+    "AC"
+  ],
+  "images": [],
+  "gmap": ""
+}

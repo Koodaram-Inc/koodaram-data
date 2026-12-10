@@ -1,0 +1,24 @@
+{
+  "name": "Chaithritha Ladies Homestay",
+  "location": "Punnakkamugal, Mudavanmugal, Thiruvananthapuram, Kerala 695032",
+  "college": "International Film Festival of Keralam",
+  "roomType": "Single / Double Sharing",
+  "price": "1400-2500 / night",
+  "distance": "~6km",
+  "gender": "female",
+  "contact": {
+    "phone": "",
+    "whatsapp": ""
+  },
+  "rating": "",
+  "curfew": "",
+  "bathroom": "",
+  "advance": "",
+  "amenities": [
+    "WiFi",
+    "AC",
+    "Parking"
+  ],
+  "images": [],
+  "gmap": ""
+}

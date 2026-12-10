@@ -1,0 +1,22 @@
+{
+  "name": "Girls Paying Guest Accommodation",
+  "location": "Sasthamangalam, Thiruvananthapuram, Kerala 695010",
+  "college": "International Film Festival of Keralam",
+  "roomType": "Shared",
+  "price": "",
+  "distance": "~2.5km",
+  "gender": "female",
+  "contact": {
+    "phone": "8943784765",
+    "whatsapp": "918943784765"
+  },
+  "rating": "",
+  "curfew": "",
+  "bathroom": "",
+  "advance": "",
+  "amenities": [
+    "Food"
+  ],
+  "images": [],
+  "gmap": ""
+}

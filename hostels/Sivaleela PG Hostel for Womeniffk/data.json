@@ -1,0 +1,24 @@
+{
+  "name": "Sivaleela PG Hostel for Women",
+  "location": "House No. 45, M.P. Appan Nagar, Near Women's College, Vazhuthacaud, Thiruvananthapuram, Kerala 695014",
+  "college": "International Film Festival of Keralam",
+  "roomType": "Shared",
+  "price": "",
+  "distance": "~800m",
+  "gender": "female",
+  "contact": {
+    "phone": "",
+    "whatsapp": ""
+  },
+  "rating": "",
+  "curfew": "",
+  "bathroom": "Attached",
+  "advance": "",
+  "amenities": [
+    "WiFi",
+    "Food",
+    "Parking"
+  ],
+  "images": [],
+  "gmap": ""
+}

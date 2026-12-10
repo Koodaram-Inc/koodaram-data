@@ -1,0 +1,24 @@
+{
+  "name": "Nandanam Homestay",
+  "location": "Near Napier Museum / Nandavanam, Thiruvananthapuram, Kerala",
+  "college": "International Film Festival of Keralam",
+  "roomType": "Private Rooms",
+  "price": "900-1500 / night",
+  "distance": "~1km",
+  "gender": "co-ed",
+  "contact": {
+    "phone": "",
+    "whatsapp": ""
+  },
+  "rating": "",
+  "curfew": "",
+  "bathroom": "Attached",
+  "advance": "",
+  "amenities": [
+    "WiFi",
+    "AC",
+    "Laundry"
+  ],
+  "images": [],
+  "gmap": ""
+}

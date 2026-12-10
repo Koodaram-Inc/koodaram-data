@@ -1,0 +1,24 @@
+{
+  "name": "Vaidehi Ladies Hostel",
+  "location": "Opposite Terumo Penpol Pvt Ltd, Between AKG Centre and General Hospital Junction, Thiruvananthapuram",
+  "college": "International Film Festival of Keralam",
+  "roomType": "Double / Triple / Four Sharing",
+  "price": "",
+  "distance": "~1.5km",
+  "gender": "female",
+  "contact": {
+    "phone": "",
+    "whatsapp": ""
+  },
+  "rating": "",
+  "curfew": "No curfew",
+  "bathroom": "",
+  "advance": "",
+  "amenities": [
+    "WiFi",
+    "Food",
+    "Security"
+  ],
+  "images": [],
+  "gmap": ""
+}
